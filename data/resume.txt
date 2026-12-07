@@ -1,0 +1,1 @@
+Built Python and SQL projects. Used pandas to clean tabular data. Developed C++ coursework.
