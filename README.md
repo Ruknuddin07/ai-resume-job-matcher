@@ -1,8 +1,12 @@
 # AI Resume Analyzer and Job Matcher
 
-An AI/ML portfolio project for Ruknuddin07, BE CSE (AI & ML), class of 2027.
-
 Rank job descriptions with TF-IDF cosine similarity and report which explicitly listed skills appear in the resume. Skills use case-insensitive whole-term matching.
+
+## Run the demo
+
+Rank the bundled sample jobs against a fictional résumé. Data Intern should appear first.
+
+Use the Run button in your editor or `python app.py` after installing the dependencies. The demo works from any working directory. Use `python app.py --help` to see the options for your own inputs.
 
 ## Setup
 
@@ -16,6 +20,12 @@ Activate it with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin
 
 ```bash
 python -m pip install -r requirements.txt
+python app.py
+```
+
+## Example with explicit arguments
+
+```bash
 python app.py data/resume.txt data/jobs.json
 python -m unittest discover -v
 ```
