@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résumé job matcher · Khuzaima Ruknuddin</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./data.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body style="--accent:#bba6ff">
+<main>
+<header><a href="https://github.com/Ruknuddin07"><span class="logo">KR</span>Khuzaima Ruknuddin</a><a href="https://github.com/Ruknuddin07/ai-resume-job-matcher">View source ↗</a></header>
+<div class="intro"><span class="tag">INTERACTIVE DEMO &nbsp; / &nbsp; TEXT SIMILARITY</span>
+<h1>Résumé job matcher</h1><p>Compare a short skills summary with three sample internships. Edit the text to see how the rankings change.</p></div>
+<div class="grid">
+<section><h2>Skills summary</h2>
+<div class="chips" id="presets"></div>
+<div><label for="resume">Sample résumé text</label><textarea id="resume" rows="6" maxlength="5000"></textarea></div>
+<p>Use sample details. The comparison runs entirely in this tab.</p></section>
+<section><small>RANKED INTERNSHIPS</small><div id="result" aria-live="polite"></div></section>
+</div>
+<footer><p>TF-IDF compares wording in the summary and job descriptions. The percentage measures text similarity. It cannot predict a hiring decision.</p><a href="https://github.com/Ruknuddin07/ai-resume-job-matcher#readme">Run the Python app ↗</a></footer>
+</main>
+</body>
+</html>
